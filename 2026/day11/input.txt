@@ -180,4 +180,4 @@ acc = 1519 - acc
 acc = 2291 - acc if acc > 1145
 acc = acc + -317
 acc = 2026 - acc
-acc = acc + 828 
+acc = acc + 828
